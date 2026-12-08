@@ -70,7 +70,7 @@ A API ficará disponível em `http://127.0.0.1:5000`. O banco `instance/daily_di
 }
 ```
 
-Na criação, envie `name` e `date_time`. `description` é opcional e `in_diet` assume `true) quando omitido. Datas devem estar em ISO 8601; horários com fuso são convertidos para UTC.
+Na criação, envie `name` e `date_time`. `description` é opcional e `in_diet` assume `true` quando omitido. Datas devem estar em ISO 8601; horários com fuso são convertidos para UTC.
 
 ## Rotas
 
